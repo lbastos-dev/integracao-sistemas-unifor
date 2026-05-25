@@ -1,0 +1,42 @@
+{
+  "info": {
+    "name": "API Clima e Geografia",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Health Check",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:3000/api/v1/health",
+          "host": ["http://localhost:3000"],
+          "path": ["api", "v1", "health"]
+        }
+      }
+    },
+    {
+      "name": "Clima por Cidade",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:3000/api/v1/clima/Fortaleza",
+          "host": ["http://localhost:3000"],
+          "path": ["api", "v1", "clima", "Fortaleza"]
+        }
+      }
+    },
+    {
+      "name": "Cidades por Estado",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:3000/api/v1/cidades/CE?limite=5",
+          "host": ["http://localhost:3000"],
+          "path": ["api", "v1", "cidades", "CE"],
+          "query": [{"key": "limite", "value": "5"}]
+        }
+      }
+    }
+  ]
+}
