@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  api-clima:
+    build: .
+    container_name: api-clima-geografia
+    ports:
+      - "3000:3000" # Mapeia a porta 3000 do seu PC para a porta 3000 do container
+    environment:
+      - PORT=3000
+      - TIMEOUT_APIS=5000
+    restart: unless-stopped
